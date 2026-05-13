@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anir Aguafay - Computer Science Student Portfolio">
+    <meta name="author" content="Anir Aguafay">
+    <title>Anir Aguafay | CS Student Portfolio</title>
+    
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="projects-data.js"></script>
+    <!-- Custom CSS & JS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="navbar__toggle" id="navbarToggle">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <nav class="Navbar" id="navbar">
+        <ul class="navbarList">
+            <li class="navbarItem"><a href="#about">About</a></li>
+            <li class="navbarItem"><a href="#skills">Skills</a></li>
+            <li class="navbarItem"><a href="#education">Education</a></li>
+            <li class="navbarItem"><a href="#projects">Projects</a></li>
+            <li class="navbarItem"><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="header">
+        <img class="profilePhoto" src="/images/vectorstock_23742690.svg" alt="Profile" />
+        <h1 class="nameSurname">Anir Aguafay</h1>
+        <p class="subtext">CS Student</p>
+        <address class="profileInfo">
+            <p class="profile">
+                <a href="mailto:aaguafay@gmail.com" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-envelope fa-sm"></i> aaguafay@gmail.com
+                </a>
+            </p>
+            <div class="icons">
+                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin fa-lg" style="color: #0A66C2;"></i></a>
+                <a href="https://github.com/Barbarya" target="_blank" rel="noopener noreferrer"><i class="fab fa-github fa-lg" style="color: #d6caca;"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter fa-lg" style="color: #1DA1F2;"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram fa-lg" style="color: #E4405F;"></i></a>
+            </div>
+        </address>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2 class="aboutHeader">About Me :</h2>
+            <div class="textZone">
+                <p class="whoAmI">
+                    I am currently a second year CS student at <strong>The Semlalia Sciences Faculty</strong> of <strong>The University of Qadi Ayyad</strong>. My interest in computer science began when I started interacting with programs of all sorts & wondered how they work. Since then, I've been building my skills in building mobile & web apps, with a particular focus on <strong>Algos, C++ Programming & UI/UX Design</strong>.
+                </p>
+                <p class="whoIllBe">
+                    I'm most energized by building UI templates, debugging code etc. Outside of coursework, I enjoy making my own library of small, handmade apps & projects & reading on the latest from the tech world. I also dabble in a bit of game development. Looking ahead, I aim to become a <strong>Full-Stack Developer</strong> and work on making all sorts of dev tools & manage both client and server-sides of projects.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills :</h2>
+            <div class="skills__container">
+                <div class="skills__category">
+                    <h3>Technical</h3>
+                
+                    <div class="skill-item">
+                        <span class="skill-item__name">C++</span>
+                        <div class="skill-item__stars" data-level="4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">React</span>
+                        <div class="skill-item__stars" data-level="2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">UI/UX Design</span>
+                        <div class="skill-item__stars" data-level="3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">JavaScript</span>
+                        <div class="skill-item__stars" data-level="4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Python</span>
+                        <div class="skill-item__stars" data-level="5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Algos & Data Structures</span>
+                        <div class="skill-item__stars" data-level="4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__category">
+                    <h3>Personal</h3>
+                
+                    <div class="skill-item">
+                        <span class="skill-item__name">Teamwork</span>
+                        <div class="skill-item__stars" data-level="5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Problem Solving</span>
+                        <div class="skill-item__stars" data-level="4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Communication</span>
+                        <div class="skill-item__stars" data-level="5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__category">
+                    <h3>Fluent Languages</h3>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">English</span>
+                        <div class="skill-item__stars" data-level="5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">French</span>
+                        <div class="skill-item__stars" data-level="4">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Arabic</span>
+                        <div class="skill-item__stars" data-level="5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Amazigh</span>
+                        <div class="skill-item__stars" data-level="5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <span class="skill-item__name">Japanese</span>
+                        <div class="skill-item__stars" data-level="2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education :</h2>
+            <div class="timeline">
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3>Bachelor's in Computer Science</h3>
+                        <span class="timeline__date">2023 – Present</span>
+                        <p>Faculty of Sciences Semlalia, Qadi Ayyad University</p>
+                        <p>2nd Year — Computer Science Program</p>
+                    </div>
+                </div>
+
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3>Scientific Baccalaureate in Physics</h3>
+                        <span class="timeline__date">2022 – 2023</span>
+                        <p>Zerktouni High School, Marrakech</p>
+                        <p>Honors: 12.3</p>
+                    </div>
+                </div>
+
+                <div class="timeline__item">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__content">
+                        <h3>Baccalaureate (1st Year)</h3>
+                        <span class="timeline__date">2021 – 2022</span>
+                        <p>Zerktouni High School, Marrakech</p>
+                        <p>Common Core — Scientific Track - Physics</p>
+                        <p>Grade: 16.8</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects :</h2>
+            <div class="projects__grid" id="projectsGrid">
+                <!-- Projects will be dynamically loaded via JavaScript -->
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact :</h2>
+            <form action="#" id="contact-form" class="contactForm">
+                <div class="contactGroup">
+                    <label for="name">Name: </label>
+                    <input type="text" name="name" id="name" placeholder="Your Name ...">
+                    <span class="contactError" id="nameError"></span>
+                </div>
+
+                <div class="contactGroup">
+                    <label for="email">Email: </label>
+                    <input type="email" name="email" id="email" placeholder="Your email ...">
+                    <span class="contactError" id="emailError"></span>
+                </div>
+
+                <div class="contactGroup">
+                    <label for="msg">Message: </label>
+                    <textarea name="msg" id="msg" rows="7" placeholder="Your Message ..."></textarea>
+                    <span class="contactError" id="msgError"></span>
+                </div>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <button id="scrollToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="main.js"></script>
+</body>
+</html>
